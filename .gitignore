@@ -1,0 +1,37 @@
+# Data (too large / restricted access)
+*.pkl
+*.npz
+*.pt
+*.csv
+*.xlsx
+
+# PUF data directories
+PUF*/
+SCI_output/
+SCI_subgroup_output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# TensorBoard
+tensorboard_logs/
